@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Restaurant | Colombo | Sri Lankan & Chinese Cuisine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Background Patterns -->
+    <div class="bg-pattern pattern-1"></div>
+    <div class="bg-pattern pattern-2"></div>
+    
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">ABC<span> Restaurant</span></a>
+            
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="nav-cta">Reserve Table</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-element floating-1"></div>
+        <div class="floating-element floating-2"></div>
+        <div class="floating-element floating-3"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate__animated animate__fadeInDown">ABC Restaurant
+                    <span>Colombo</span>
+                </h1>
+                <p class="animate__animated animate__fadeInUp animate__delay-1s">Experience the perfect fusion of authentic Sri Lankan flavors and exquisite Chinese cuisine in the heart of Colombo. Where tradition meets culinary artistry.</p>
+                <a href="#menu" class="btn animate__animated animate__fadeInUp animate__delay-2s">Explore Our Menu</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Story</h2>
+                <p>Established in 2005, ABC Restaurant has been a cornerstone of Colombo's culinary scene, blending traditional recipes with contemporary presentation.</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1554679665-f5537f187268?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Restaurant Interior">
+                </div>
+                <div class="about-text">
+                    <h3>A Culinary Journey Through Sri Lanka & China</h3>
+                    <p>Nestled in the vibrant city of Colombo, ABC Restaurant offers a unique dining experience that celebrates the rich culinary traditions of Sri Lanka and China. Our chefs, trained in both traditions, craft dishes that honor authenticity while embracing innovation.</p>
+                    <p>We source our ingredients daily from local markets and trusted suppliers, ensuring each dish is prepared with the freshest produce, aromatic spices, and utmost care.</p>
+                    
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-utensils"></i>
+                            <div>
+                                <h4>Authentic Cuisine</h4>
+                                <p>Traditional Sri Lankan & Chinese dishes</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>9:00 AM – 10:00 PM Daily</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Prime Location</h4>
+                                <p>Conveniently located in Colombo</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <h4>Fresh Ingredients</h4>
+                                <p>Locally sourced, seasonal produce</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Menu</h2>
+                <p>Discover our carefully curated selection of traditional dishes, each prepared with authentic spices and cooking techniques.</p>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All Dishes</button>
+                <button class="category-btn" data-category="sri-lankan">Sri Lankan</button>
+                <button class="category-btn" data-category="chinese">Chinese</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="beverages">Beverages</button>
+            </div>
+            
+            <div class="menu-items">
+                <!-- Sri Lankan Dishes -->
+                <div class="menu-item visible" data-category="sri-lankan">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1381&q=80" alt="Rice and Curry">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Traditional Rice & Curry</h3>
+                        <p>Aromatic rice served with a selection of four curries, sambol, and papadum.</p>
+                        <div class="price">Rs. 1,200</div>
+                    </div>
+                </div>
+                
+                <div class="menu-item visible" data-category="sri-lankan">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Kottu Roti">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Chicken Kottu Roti</h3>
+                        <p>Chopped roti stir-fried with chicken, vegetables, and aromatic spices.</p>
+                        <div class="price">Rs. 950</div>
+                    </div>
+                </div>
+                
+                <!-- Chinese Dishes -->
+                <div class="menu-item visible" data-category="chinese">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Chicken Fried Rice">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Special Chicken Fried Rice</h3>
+                        <p>Fragrant fried rice with tender chicken pieces, vegetables, and soy sauce.</p>
+                        <div class="price">Rs. 1,100</div>
+                    </div>
+                </div>
+                
+                <div class="menu-item visible" data-category="chinese">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1392&q=80" alt="Sweet and Sour Pork">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Sweet & Sour Pork</h3>
+                        <p>Crispy pork tossed in a tangy sweet and sour sauce with bell peppers.</p>
+                        <div class="price">Rs. 1,350</div>
+                    </div>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="menu-item visible" data-category="desserts">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Watalappan">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Watalappan</h3>
+                        <p>Traditional Sri Lankan coconut custard pudding sweetened with jaggery.</p>
+                        <div class="price">Rs. 450</div>
+                    </div>
+                </div>
+                
+                <!-- Beverages -->
+                <div class="menu-item visible" data-category="beverages">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Tropical Drinks">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Tropical Fruit Coolers</h3>
+                        <p>Refreshing blend of seasonal tropical fruits with mint and lime.</p>
+                        <div class="price">Rs. 380</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Map Section -->
+    <section id="location" class="map">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Location</h2>
+                <p>Find us in the heart of Colombo. We're conveniently located for both lunch breaks and evening dinners.</p>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-safe-zone">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Buttons move away when interacting with map</span>
+                </div>
+                <div class="map-iframe-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.798511757687!2d79.852243!3d6.927079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593e65e5a78f%3A0xea6e8f4b3c5c4b0!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1689451094482!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ABC Restaurant Location in Colombo"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you. Reach out for reservations, inquiries, or just to say hello!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Galle Road, Colombo, Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>077 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Sunday: 9:00 AM – 10:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-utensils"></i>
+                        <div>
+                            <h4>Cuisine</h4>
+                            <p>Sri Lankan & Chinese</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Reserve a Table</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Reservation Date</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" class="form-control" required>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6+">6+ People</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Make Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ABC Restaurant</h3>
+                    <p>Serving authentic Sri Lankan and Chinese cuisine in Colombo since 2005. Experience traditional flavors in a modern setting.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-links">
+                        <li>Monday: 9:00 AM – 10:00 PM</li>
+                        <li>Tuesday: 9:00 AM – 10:00 PM</li>
+                        <li>Wednesday: 9:00 AM – 10:00 PM</li>
+                        <li>Thursday: 9:00 AM – 10:00 PM</li>
+                        <li>Friday: 9:00 AM – 10:00 PM</li>
+                        <li>Saturday: 9:00 AM – 10:00 PM</li>
+                        <li>Sunday: 9:00 AM – 10:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 ABC Restaurant. All rights reserved. | 123 Galle Road, Colombo | Phone: 077 123 4567</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Floating Buttons Container -->
+    <div class="floating-buttons-container" id="floatingButtonsContainer">
+        <!-- Back to Top Button -->
+        <div class="back-to-top tooltip" id="backToTop" data-tooltip="Back to Top">
+            <i class="fas fa-chevron-up"></i>
+        </div>
+        
+        <!-- Floating Reservation Button -->
+        <div class="floating-reservation tooltip" id="floatingReservation" data-tooltip="Reserve a Table">
+            <i class="fas fa-calendar-alt"></i>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</body>
+</html>
